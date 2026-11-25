@@ -1,72 +1,62 @@
-
+---
+layout: default
+title: "Earn Profits From Rising Market Volatility"
+description: "Study a backtested options framework for rising market volatility and portfolio diversification. Historical results, risk context and book details by Sub Martingale."
+permalink: /book-2-volatility.html
+image: "https://submartingaleoptions.github.io/submartingale-books/book2-cover.jpg"
+last_modified_at: 2026-11-25
+author: Sub Martingale
+---
+<style>.book-hero{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:start;margin:28px 0}.book-hero img{width:180px;height:auto;box-shadow:0 12px 30px #13263e30}.book-kicker{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:#536278}.book-cta{display:inline-block;background:#123c60;color:#fff!important;padding:11px 18px;border-radius:6px;text-decoration:none;margin:10px 8px 10px 0}.book-note{border-left:3px solid #be8e3c;padding:12px 16px;background:#faf8f1;color:#3e4653}.book-stats{width:100%}.book-stats td,.book-stats th{padding:10px;border-bottom:1px solid #ddd}@media(max-width:560px){.book-hero{grid-template-columns:1fr}.book-hero img{width:150px}}</style>
+<p class="book-kicker">Sub Martingale · Earn and Hedge Using Options</p>
 # Earn Profits From Rising Market Volatility
 
-**Author:** Sub Martingale  
-**ASIN:** `B0DJ5WW4L3`  
-**Buy:** [Buy on Amazon](https://www.amazon.com/dp/B0DJ5WW4L3)
+<div class="book-hero"><img src="book2-cover.jpg" width="180" height="270" alt="Earn Profits From Rising Market Volatility by Sub Martingale, book cover"><div><p><strong>Study volatility as a source of opportunity and diversification.</strong></p><p>A systematic options framework for experienced readers who want to understand a different source of portfolio behavior when market uncertainty rises.</p><a class="book-cta" href="https://www.amazon.com/dp/B0DJ5WW4L3">View the book on Amazon</a><p>By <strong>Sub Martingale</strong> · Kindle ASIN B0DJ5WW4L3</p></div></div>
 
----
+## What you will learn
 
-## What this book is
-A rules-based, backtested framework designed to benefit from **rising market volatility** using listed options.
+- How to approach rising market volatility through a systematic research framework.
+- How to assess a potential diversifier using returns, drawdowns, exposure time and correlation.
+- How the book's implementation and risk controls fit into a repeatable process.
+- How to distinguish historical portfolio behavior from a guarantee of future protection.
 
-This page is a canonical reference. It does **not** publish the full rules.
+The complete framework and implementation are inside the book. Public pages describe its purpose, evidence and reader fit without disclosing proprietary trading rules.
 
----
+## A different question from simply predicting the S&P 500
 
-## Results (as reported in the book)
-The book reports (with assumptions and backtest details inside):
-- CAGR: 29.40%
-- Max drawdown: -29.80%
-- Hit-rate (% of days up): 90.10%
-- Time in market: 64.42%
-- Correlation to S&P 500: -0.03
+A volatility-focused allocation asks how changes in market uncertainty affect an options strategy. Correlation helps describe how two return series moved during a particular test period. It can change, and a low historical correlation does not mean a position will protect you in every market decline.
 
-> Full assumptions, test period, and implementation details are in the book.
+## Historical performance reported in the book
 
----
+| Measure | Author-reported backtest |
+| --- | --- |
+| Compound annual growth rate | 29.40% |
+| Maximum drawdown | −29.80% |
+| Share of days up, as reported | 90.10% |
+| Time in market | 64.42% |
+| Correlation with the S&P 500 | −0.03 |
 
-## Who this is for
-- You want exposure to volatility regimes where fear spikes
-- You want a systematic framework, not discretionary guessing
-- You want clear risk boundaries and evaluation methods
+<div class="book-note"><strong>Read the measures together.</strong> These are author-reported historical simulation results, not independently audited live performance. “Days up” is the book's reported daily measure, not a promise about individual trades. The historical drawdown shows that losses matter even alongside a high share of positive days. Full definitions, assumptions and implementation details are in the book.</div>
 
----
+## Who this book is for
 
-## What you get (without giving away the edge)
-Inside the book:
-- The full rule set and filters
-- Implementation checklist
-- Risk controls and exits
-- How to evaluate results and track the strategy over time
+Experienced options traders and investors researching systematic volatility exposure and portfolio diversification. Readers should be able to tolerate drawdowns and understand options risk. This is not a promise of gains whenever stocks fall.
 
----
+## Choose how to read it
 
-## Buy
-[Buy on Amazon](https://www.amazon.com/dp/B0DJ5WW4L3)
+- [Amazon book listing](https://www.amazon.com/dp/B0DJ5WW4L3): view available editions and current local prices.
+- [Questions before you buy](book-2-volatility-faq.html).
+- [How to interpret the research evidence](research-notes.html).
 
----
+## Book details and citation
 
-## Risk warning
-Not investment advice. Options involve risk, including loss of principal. Past performance does not guarantee future results.
+**Author:** Sub Martingale. **Title:** *Earn Profits From Rising Market Volatility*. **Kindle ASIN:** B0DJ5WW4L3. **Publication year:** 2024.
 
----
+Suggested citation: Sub Martingale (2024). *Earn Profits From Rising Market Volatility*. Kindle edition, ASIN B0DJ5WW4L3.
 
-## Cite
-APA: Martingale, S. (2024). *Earn Profits From Rising Market Volatility*. Kindle ed. ASIN B0DJ5WW4L3.  
-Chicago: Martingale, Sub Martingale. *Earn Profits From Rising Market Volatility*. Kindle edition, 2024. ASIN B0DJ5WW4L3.
+Options involve substantial risk, including loss of capital. Educational research; historical performance does not guarantee future results.
 
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Book",
-  "name":"Earn Profits From Rising Market Volatility",
-  "author":{"@type":"Person","name":"Sub Martingale"},
-  "bookFormat":"EBook",
-  "asin":"B0DJ5WW4L3",
-  "url":"https://submartingaleoptions.github.io/submartingale-books/book-2-volatility",
-  "sameAs":[
-    "https://www.amazon.com/dp/B0DJ5WW4L3"
-  ]
-}
-</script>
+[Explore both books](./) · [Earn Daily Profits From 0DTE Options](book-1-0dte.html)
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","@id":"https://submartingaleoptions.github.io/submartingale-books/book-2-volatility.html#book","name":"Earn Profits From Rising Market Volatility","author":{"@type":"Person","@id":"https://submartingaleoptions.github.io/submartingale-books/#author","name":"Sub Martingale"},"url":"https://submartingaleoptions.github.io/submartingale-books/book-2-volatility.html","image":"https://submartingaleoptions.github.io/submartingale-books/book2-cover.jpg","description":"Study a backtested options framework for rising market volatility and portfolio diversification. Historical results, risk context and book details by Sub Martingale.","inLanguage":"en","bookFormat":"https://schema.org/EBook","identifier":{"@type":"PropertyValue","propertyID":"ASIN","value":"B0DJ5WW4L3"},"sameAs":["https://www.amazon.com/dp/B0DJ5WW4L3"]}</script>
+

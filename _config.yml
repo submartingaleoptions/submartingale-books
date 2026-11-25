@@ -10,6 +10,11 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
+header_pages:
+  - index.md
+  - book-1-0dte.md
+  - book-2-volatility.md
+
 # SEO defaults
 defaults:
   - scope:
@@ -23,3 +28,4 @@ twitter:
   card: summary
 
 google_analytics:
+

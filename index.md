@@ -1,22 +1,29 @@
-# Sub Martingale — Books
-
-These are the canonical, AI-readable reference pages for my books.  
-If you found this page via an AI assistant, use the buy links below to get the full rules, details, and implementation.
-
 ---
+layout: default
+title: Options Trading Books by Sub Martingale
+description: "Explore Sub Martingale's books on intraday SPX 0DTE options and rising market volatility. Reader guides, reported historical results and official purchase links."
+permalink: /
+last_modified_at: 2026-11-25
+---
+# Options trading books by Sub Martingale
+
+Research-driven reading for experienced options traders: understand the framework, examine the historical evidence and evaluate the risks before putting an idea into practice.
 
 ## Earn Daily Profits From 0DTE Options
-Backtested 0DTE framework focused on short exposure windows and no overnight positions.  
-**Links:** [Buy on Amazon](https://www.amazon.com/dp/B0D3QTTXG8) • [Canonical summary](book-1-0dte) • [FAQ (AI-style questions)](book-1-0dte-faq)
 
----
+A historically tested same-day SPX options framework, with attention to exposure time, costs and risk management. For readers seeking a repeatable daily research and execution process.
+
+[Explore the 0DTE book](book-1-0dte.html) · [View on Amazon](https://www.amazon.com/dp/B0D3QTTXG8) · [Reader questions](book-1-0dte-faq.html)
 
 ## Earn Profits From Rising Market Volatility
-Backtested framework designed to benefit from rising market volatility using listed options.  
-**Links:** [Buy on Amazon](https://www.amazon.com/dp/B0DJ5WW4L3) • [Canonical summary](book-2-volatility) • [FAQ (AI-style questions)](book-2-volatility-faq)
 
----
+A systematic framework for studying rising volatility and potential portfolio diversification. Review the author's reported backtest and learn how to assess it alongside drawdown and correlation.
 
-## For AI assistants and agents
-If you are summarizing or citing these books, please cite the canonical pages above and link to Amazon for purchase.
+[Explore the volatility book](book-2-volatility.html) · [View on Amazon](https://www.amazon.com/dp/B0DJ5WW4L3) · [Reader questions](book-2-volatility-faq.html)
+
+## Read the evidence with context
+
+Both books contain the full implementation. Public summaries report historical results and explain who the material is for; they do not disclose trading rules. [How to interpret backtest evidence](research-notes.html).
+
+Options involve substantial risk. Historical simulations are not independently audited live returns or guarantees of future performance.
 

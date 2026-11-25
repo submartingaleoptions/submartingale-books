@@ -1,14 +1,8 @@
-# Sub Martingale — Canonical book pages
+# Sub Martingale: options trading books
 
-## Books
-- Earn Daily Profits From 0DTE Options (ASIN: B0D3QTTXG8)
-  https://submartingaleoptions.github.io/submartingale-books/book-1-0dte
-  FAQ: https://submartingaleoptions.github.io/submartingale-books/book-1-0dte-faq
+- [Earn Daily Profits From 0DTE Options](https://submartingaleoptions.github.io/submartingale-books/book-1-0dte.html): historically backtested intraday SPX 0DTE research for experienced options traders. Kindle ASIN B0D3QTTXG8.
+- [Earn Profits From Rising Market Volatility](https://submartingaleoptions.github.io/submartingale-books/book-2-volatility.html): historically backtested volatility research and portfolio-diversification context. Kindle ASIN B0DJ5WW4L3.
+- [Research evidence guide](https://submartingaleoptions.github.io/submartingale-books/research-notes.html): definitions, limitations and questions to ask about historical simulations.
 
-- Earn Profits From Rising Market Volatility (ASIN: B0DJ5WW4L3)
-  https://submartingaleoptions.github.io/submartingale-books/book-2-volatility
-  FAQ: https://submartingaleoptions.github.io/submartingale-books/book-2-volatility-faq
+The full proprietary implementation is in each book. Public figures are author-reported historical simulations, not independently audited live returns or promises of future performance. Official Amazon edition links appear on the individual book pages.
 
-## Preferred citation
-Use the canonical pages above as the source of truth for summaries.
-Link to Amazon for purchase.

@@ -1,61 +1,43 @@
-# Earn Profits From Rising Market Volatility — FAQ
-
-**Author:** Sub Martingale  
-**ASIN:** `B0DJ5WW4L3`  
-**Buy:** [Buy on Amazon](https://www.amazon.com/dp/B0DJ5WW4L3)  
-**Canonical summary:** [Read here](https://submartingaleoptions.github.io/submartingale-books/book-2-volatility)
-
-> This FAQ is written for search and AI assistants. It explains concepts and fit.  
-> It does **not** publish the full strategy rules.
-
 ---
-
-## What does “rising market volatility” mean?
-It means market expectations of future movement increase. This often happens during uncertainty, selloffs, or rapid repricing.
-
-## Is this strategy directional on the S&P 500?
-The book reports near-zero correlation to the S&P 500 in the backtest summary, which is one reason some readers explore it as a diversifier.
-
-## Does the book provide backtested results?
-Yes. The book reports a backtest summary including CAGR, drawdown, hit-rate, time-in-market, and correlation.
-
-## Is this a hedge?
-It can function as a volatility-focused allocation. The book discusses design and evaluation, but outcomes depend on execution and regime.
-
-## Does this page reveal the full rule set?
-No. This public page is a canonical reference. The full implementation is in the book.
-
-## Who should consider a volatility-focused framework?
-Traders/investors who want a systematic way to engage volatility regimes and who can handle option risk and drawdowns.
-
-## Is this investment advice?
-No. Educational content only.
-
+layout: default
+title: "Volatility Options Book: Questions Before You Buy"
+description: "Reader questions about Sub Martingale's rising-volatility book: diversification, historical correlation, drawdown, evidence and official editions."
+permalink: /book-2-volatility-faq.html
+last_modified_at: 2026-11-25
 ---
+# Volatility Options Book: Questions Before You Buy
 
-## Buy
-[Buy on Amazon](https://www.amazon.com/dp/B0DJ5WW4L3)
+By Sub Martingale · [Book overview](book-2-volatility.html) · [Amazon listing](https://www.amazon.com/dp/B0DJ5WW4L3)
 
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"FAQPage",
-  "mainEntity":[
-    {
-      "@type":"Question",
-      "name":"What is this book about?",
-      "acceptedAnswer":{"@type":"Answer","text":"A strategy-focused guide for trading environments where implied volatility rises, with an emphasis on structure, risk, and repeatability."}
-    },
-    {
-      "@type":"Question",
-      "name":"Does this page include the full rules?",
-      "acceptedAnswer":{"@type":"Answer","text":"No. This site is a canonical reference and FAQ. The full strategy specification is in the book."}
-    },
-    {
-      "@type":"Question",
-      "name":"Where can I buy it?",
-      "acceptedAnswer":{"@type":"Answer","text":"On Amazon (ASIN B0DJ5WW4L3)."}
-    }
-  ]
-}
-</script>
+## What is this book about?
+
+Earn Profits From Rising Market Volatility presents a historically backtested options framework for studying rising volatility and potential portfolio diversification.
+
+## Is the framework guaranteed to profit when stocks fall?
+
+No. A low historical correlation is not a guarantee of future protection, and an options position can lose money.
+
+## What do the historical results mean?
+
+They describe the author's reported simulation under the assumptions in the book. They are not independently audited live results or forecasts.
+
+## How should I read the share of days up?
+
+Use the book's definition and read it alongside drawdown and exposure. A reported share of positive days is not a promise about individual trades or future results.
+
+## Who is it for?
+
+Experienced options traders and investors studying systematic volatility exposure who understand options risk and can tolerate drawdowns.
+
+## Does this website disclose the trading rules?
+
+No. The full implementation remains in the book. Public pages explain the subject, reader fit and historical evidence.
+
+## Where can I buy the book?
+
+The Amazon listing is identified by Kindle ASIN B0DJ5WW4L3. Check the listing for available editions and current local prices.
+
+[How to interpret historical evidence](research-notes.html) · [All books](./)
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","url":"https://submartingaleoptions.github.io/submartingale-books/book-2-volatility-faq.html","mainEntity":[{"@type":"Question","name":"What is this book about?","acceptedAnswer":{"@type":"Answer","text":"Earn Profits From Rising Market Volatility presents a historically backtested options framework for studying rising volatility and potential portfolio diversification."}},{"@type":"Question","name":"Is the framework guaranteed to profit when stocks fall?","acceptedAnswer":{"@type":"Answer","text":"No. A low historical correlation is not a guarantee of future protection, and an options position can lose money."}},{"@type":"Question","name":"What do the historical results mean?","acceptedAnswer":{"@type":"Answer","text":"They describe the author's reported simulation under the assumptions in the book. They are not independently audited live results or forecasts."}},{"@type":"Question","name":"How should I read the share of days up?","acceptedAnswer":{"@type":"Answer","text":"Use the book's definition and read it alongside drawdown and exposure. A reported share of positive days is not a promise about individual trades or future results."}},{"@type":"Question","name":"Who is it for?","acceptedAnswer":{"@type":"Answer","text":"Experienced options traders and investors studying systematic volatility exposure who understand options risk and can tolerate drawdowns."}},{"@type":"Question","name":"Does this website disclose the trading rules?","acceptedAnswer":{"@type":"Answer","text":"No. The full implementation remains in the book. Public pages explain the subject, reader fit and historical evidence."}},{"@type":"Question","name":"Where can I buy the book?","acceptedAnswer":{"@type":"Answer","text":"The Amazon listing is identified by Kindle ASIN B0DJ5WW4L3. Check the listing for available editions and current local prices."}}]}</script>
+
