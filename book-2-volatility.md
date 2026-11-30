@@ -4,7 +4,7 @@ title: "Earn Profits From Rising Market Volatility"
 description: "Study a backtested options framework for rising market volatility and portfolio diversification. Historical results, risk context and book details by Sub Martingale."
 permalink: /book-2-volatility.html
 image: "https://submartingaleoptions.github.io/submartingale-books/book2-cover.jpg"
-last_modified_at: 2026-11-25
+last_modified_at: 2026-11-30
 author: Sub Martingale
 ---
 <style>.book-hero{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:start;margin:28px 0}.book-hero img{width:180px;height:auto;box-shadow:0 12px 30px #13263e30}.book-kicker{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:#536278}.book-cta{display:inline-block;background:#123c60;color:#fff!important;padding:11px 18px;border-radius:6px;text-decoration:none;margin:10px 8px 10px 0}.book-note{border-left:3px solid #be8e3c;padding:12px 16px;background:#faf8f1;color:#3e4653}.book-stats{width:100%}.book-stats td,.book-stats th{padding:10px;border-bottom:1px solid #ddd}@media(max-width:560px){.book-hero{grid-template-columns:1fr}.book-hero img{width:150px}}</style>
@@ -41,6 +41,12 @@ A volatility-focused allocation asks how changes in market uncertainty affect an
 ## Who this book is for
 
 Experienced options traders and investors researching systematic volatility exposure and portfolio diversification. Readers should be able to tolerate drawdowns and understand options risk. This is not a promise of gains whenever stocks fall.
+
+## How this book differs from the 0DTE book
+
+*Earn Profits From Rising Market Volatility* focuses on volatility research and the role an options allocation might play alongside other investments. *Earn Daily Profits From 0DTE Options* addresses a same-day SPX research and execution process. Choose the volatility book if your central question is how an allocation behaves as uncertainty changes, rather than how to organize a daily 0DTE routine.
+
+Before implementing anything, read the book's definitions of returns, costs, exposure and drawdown together. Compare the full test assumptions with the risk you can actually take, rather than selecting an allocation from one headline return or correlation number. The complete trading rules remain in the purchased book.
 
 ## Choose how to read it
 
