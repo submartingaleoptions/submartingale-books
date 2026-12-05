@@ -164,6 +164,8 @@ So here is my advice if you are trying to decide how excited, or how scared, to 
 
 When the answer is yes, again and again, with no human holding its hand, then pay attention. Until then, the rock is still winning, at about 8% a year.
 
+One more thought. Perhaps it is possible that OpenAI and Anthropic are purposely blocking these abilities. Maybe the models could do more, and the companies are holding them back for safety or legal reasons. I cannot rule that out. But from where I sit the result is the same: no dollar.
+
 *This article was drafted with Claude, the AI that failed the test, and edited by the author. Also published on [Medium](https://medium.com/@submartingaleoptions/the-dollar-test-why-ai-is-nowhere-near-superintelligence-7625182e7f0e).*
 
 [All books](./)
