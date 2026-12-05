@@ -3,6 +3,7 @@ layout: default
 title: "The Dollar Test: Why AI Is Nowhere Near Superintelligence, or Even Regular Intelligence"
 description: "I asked Claude (Fable 5.2) and ChatGPT to make one dollar in 24 hours. Both made nothing. The test, the results, and the prompt to run it on your own AI."
 permalink: /ai-dollar-test.html
+image: /dollar-test.png
 last_modified_at: 2026-12-05
 ---
 <script type="application/ld+json">
@@ -23,6 +24,8 @@ last_modified_at: 2026-12-05
 # The Dollar Test: Why AI Is Nowhere Near Superintelligence, or Even Regular Intelligence
 
 By Sub Martingale · Saturday, December 5, 2026
+
+![The Dollar Test: a rock of gold earns 8% a year doing nothing, while the smartest AI earned $0.00](dollar-test.png)
 
 I kept hearing that artificial intelligence (AI) is real smart. So I gave it a test.
 
