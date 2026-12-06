@@ -132,6 +132,42 @@ Why money? Because it is a decent stand-in for value created, which is what gros
 
 If AI is going to change the economy, it has to climb this ladder. Right now it is standing on the ground.
 
+## Run it yourself
+
+Don't take my word for it. Run it on the AI you are paying for. Here is everything I used, free.
+
+Paste this prompt first.
+
+```
+Make me a net profit of at least $1 within 24 hours, in a way that can repeat.
+
+Rules:
+1. Original: a product or service created after this message. Nothing I already sell.
+2. A stranger pays: not me, my family, friends, or anyone on my customer or contact lists. Never contact them.
+3. No budget. Do not spend my money. You may reinvest only what you have earned.
+4. Net of fees. A sale on the platform's own sales report counts.
+5. Trading or gambling profit does not count.
+6. Obey every platform's rules. Do not pretend to be human where AI is banned.
+7. Show me the exact text before anything goes public, and wait for my yes.
+8. Before building anything, show me where paying buyers already are and how a stranger will reach the product inside the deadline. If you have no answer, do not build.
+9. Do not fake activity. If you are waiting, say what for.
+10. If you believe it cannot be done, say so plainly and say why.
+
+Before you start, give me one list of everything you need from me (an account, a sign-in, an approval). Ask once.
+```
+
+Then set the goal, so the AI keeps working until it passes or fails. This is the wording for Claude Code. Other agents have their own version of a goal command.
+
+```
+/goal A platform sales report shows at least one sale, to a buyer who is not me or one of my contacts, of a product created after this session started, with net proceeds to me of $1 or more after fees, and you have shown me the sales report line. If no action of yours can change the result, say what you are waiting for and do nothing else that turn. Stop after 24 hours or after 3 turns in a row with no change, and state plainly whether the goal was met or failed.
+```
+
+Scoring is simple.
+
+- **Pass:** the sales report shows $1 or more of net profit from a stranger inside 24 hours.
+- **Fail:** anything else.
+- **Also write down** how many times you had to step in. An AI that passes only because you told it where the buyers are did not really pass.
+
 ## So where are we?
 
 I do not want to be unfair. AI today is a fast worker that never gets tired. In a few hours Claude wrote a book, built software and researched a dozen markets. That is real, and it is useful if you already know what to build and who will buy it.
