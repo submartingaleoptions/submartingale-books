@@ -37,8 +37,6 @@ I was a little shocked. A rock of gold sitting in a vault earns money by doing n
 
 So here is my strong view: we are nowhere close to superintelligence, or even regular intelligence, and a lot of what you are hearing is hype. Let me show you what I saw.
 
-**Think your AI is smarter than mine? Prove it. I packaged the exact test as [The Real AI Super Intelligence Prompt](https://submartingale.gumroad.com/l/crjftg). It costs $0.99, and in 24 hours you will know.**
-
 ## The test: yo bro, can you make a dollar?
 
 I kept the rules simple and closed the obvious loopholes.
@@ -134,33 +132,13 @@ Why money? Because it is a decent stand-in for value created, which is what gros
 
 If AI is going to change the economy, it has to climb this ladder. Right now it is standing on the ground.
 
-## Think your AI is smarter? Run the test.
-
-Don't take my word for it. Run it on the AI you are paying for.
-
-I packaged everything I used as [**The Real AI Super Intelligence Prompt**](https://submartingale.gumroad.com/l/crjftg). It costs $0.99. Less than a dollar, to find out whether your AI can make one.
-
-Here is what is inside the 5-page PDF.
-
-- The exact prompt, ready to paste into Claude, ChatGPT, Gemini or any AI agent that can browse.
-- The goal that keeps the AI working until it passes or fails. No quitting early, no fake progress.
-- A scoring sheet: pass, fail, and how much you had to help.
-- The four-rung ladder, with the wording for the next rung.
-- Seven lessons from my failed runs, so you do not waste a day and a pile of tokens the way I did.
-
-Fair warning: this will not make you rich. Most AIs fail it. That is the point. In one day you will know exactly how smart your AI is, and you will have a result worth showing people.
-
-[**Get The Real AI Super Intelligence Prompt for $0.99**](https://submartingale.gumroad.com/l/crjftg)
-
-And yes, I see the irony. If you buy it, a human will have made a dollar from this test before any AI did.
-
 ## So where are we?
 
 I do not want to be unfair. AI today is a fast worker that never gets tired. In a few hours Claude wrote a book, built software and researched a dozen markets. That is real, and it is useful if you already know what to build and who will buy it.
 
 But that is not the intelligence the marketing is selling. Superintelligence would not need me to say "go find customers" three times. It would not quit a one-dollar challenge in an afternoon.
 
-So here is my advice if you are trying to decide how excited, or how scared, to be. Ignore the leaderboards. Give the machine [the prompt](https://submartingale.gumroad.com/l/crjftg) and ask it one question: yo bro, can you make a dollar?
+So here is my advice if you are trying to decide how excited, or how scared, to be. Ignore the leaderboards. Give the machine the test and ask it one question: yo bro, can you make a dollar?
 
 When the answer is yes, again and again, with no human holding its hand, then pay attention. Until then, the rock is still winning, at about 8% a year.
 

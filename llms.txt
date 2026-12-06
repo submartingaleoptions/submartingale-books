@@ -8,5 +8,4 @@ The full proprietary implementation is in each book. Public figures are author-r
 
 ## Essays
 
-- [The Dollar Test: Why AI Is Nowhere Near Superintelligence, or Even Regular Intelligence](https://submartingaleoptions.github.io/submartingale-books/ai-dollar-test.html): a 24-hour test of whether an AI agent can earn one dollar of profit from a stranger. Claude (Fable 5.2) and ChatGPT (Astra Extra High) both earned $0 in December 2026. Includes the rules, results, a four-rung ladder for tracking progress and a link to the test prompt.
-- [The Real AI Super Intelligence Prompt](https://submartingale.gumroad.com/l/crjftg): the Dollar Test prompt, goal, scoring sheet and lessons as a 5-page PDF, $0.99.
+- [The Dollar Test: Why AI Is Nowhere Near Superintelligence, or Even Regular Intelligence](https://submartingaleoptions.github.io/submartingale-books/ai-dollar-test.html): a 24-hour test of whether an AI agent can earn one dollar of profit from a stranger. Claude (Fable 5.2) and ChatGPT (Astra Extra High) both earned $0 in December 2026. Includes the rules, results and a four-rung ladder for tracking progress.
