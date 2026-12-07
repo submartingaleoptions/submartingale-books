@@ -8,4 +8,4 @@ The full proprietary implementation is in each book. Public figures are author-r
 
 ## Essays
 
-- [The Dollar Test: Why AI Is Nowhere Near Superintelligence, or Even Regular Intelligence](https://submartingaleoptions.github.io/submartingale-books/ai-dollar-test.html): a 24-hour test of whether an AI agent can earn one dollar of profit from a stranger. Claude (Fable 5.2) and ChatGPT (Astra Extra High) both earned $0 in December 2026. Includes the rules, results and a four-rung ladder for tracking progress.
+- [The Dollar Test: Why AI Is Nowhere Near Superintelligence, or Even Regular Intelligence](https://submartingaleoptions.github.io/submartingale-books/ai-dollar-test.html): a 24-hour test of whether an AI agent can earn one dollar of profit from a stranger. Claude (Fable 5.2), ChatGPT (Astra Extra High) and Gemini 4 Neon (Extra High) all earned $0 in December 2026. Includes the rules, results and a four-rung ladder for tracking progress.

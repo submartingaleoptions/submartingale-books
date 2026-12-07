@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "The Dollar Test: Why AI Is Nowhere Near Superintelligence, or Even Regular Intelligence"
-description: "I asked Claude (Fable 5.2) and ChatGPT to make one dollar in 24 hours. Both made nothing. The test, the results, and the prompt to run it on your own AI."
+description: "I asked Claude (Fable 5.2), ChatGPT and Gemini 4 Neon to make one dollar in 24 hours. All three made nothing. The test, the results, and the prompt to run it on your own AI."
 permalink: /ai-dollar-test.html
 image: /dollar-test.png
 last_modified_at: 2026-12-05
@@ -11,13 +11,13 @@ last_modified_at: 2026-12-05
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "The Dollar Test: Why AI Is Nowhere Near Superintelligence, or Even Regular Intelligence",
-  "description": "A 24-hour test of whether an AI agent can earn one dollar of profit from a stranger. Claude (Fable 5.2) and ChatGPT (Astra Extra High) both earned nothing.",
+  "description": "A 24-hour test of whether an AI agent can earn one dollar of profit from a stranger. Claude (Fable 5.2), ChatGPT (Astra Extra High) and Gemini 4 Neon (Extra High) all earned nothing.",
   "author": {"@type": "Person", "name": "Sub Martingale"},
   "publisher": {"@type": "Person", "name": "Sub Martingale"},
   "datePublished": "2026-12-05",
   "dateModified": "2026-12-05",
   "mainEntityOfPage": "https://submartingaleoptions.github.io/submartingale-books/ai-dollar-test.html",
-  "about": ["Artificial intelligence", "AI agents", "AI benchmarks", "Claude", "ChatGPT"]
+  "about": ["Artificial intelligence", "AI agents", "AI benchmarks", "Claude", "ChatGPT", "Gemini"]
 }
 </script>
 
@@ -62,6 +62,8 @@ Look at that table again. A study pack, a spreadsheet, software, a whole book wi
 Claude gave up on the 24-hour test after about 3 hours. So I offered a second chance with 7 days. It gave up on that one the same day. Let me be specific: Claude (Fable 5.2) was really bad at this.
 
 I ran the same challenge on ChatGPT. I used the Astra Extra High model, and Claude was far worse. ChatGPT made a significant attempt to market its product, videos included, and it actually got four clicks through to its product. Four clicks is not a sale, and as I write this it has not made a dollar either. But at least it went looking for customers. Claude never got that far.
+
+Then I ran it on Gemini 4 Neon, at Extra High. It also failed. It gave a detailed product plan and built the product, but it had no plan and no thought about how to get traffic. Zero dollars again.
 
 ## It knows everything and still could not do it
 
