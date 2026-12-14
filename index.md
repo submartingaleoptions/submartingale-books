@@ -3,7 +3,7 @@ layout: default
 title: Options Trading Books by Sub Martingale
 description: "Explore Sub Martingale's books on intraday SPX 0DTE options and rising market volatility. Reader guides, reported historical results and official purchase links."
 permalink: /
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-14
 ---
 # Options trading books by Sub Martingale
 
@@ -27,7 +27,7 @@ Both books contain the full implementation. Public summaries report historical r
 
 ## Essay: The Dollar Test
 
-Can an AI make one dollar on its own? I gave Claude, ChatGPT and Gemini 24 hours. All three made nothing. [Read The Dollar Test](ai-dollar-test.html)
+Can an AI make one dollar on its own? Claude, ChatGPT and Gemini all failed. On December 14, I tried 6.3 Astra. It also made $0. [Read The Dollar Test](ai-dollar-test.html)
 
 Options involve substantial risk. Historical simulations are not independently audited live returns or guarantees of future performance.
 

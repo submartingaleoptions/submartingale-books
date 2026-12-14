@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "The Dollar Test: Why AI Is Nowhere Near Superintelligence, or Even Regular Intelligence"
-description: "I asked Claude (Fable 5.2), ChatGPT and Gemini 4 Neon to make one dollar in 24 hours. All three made nothing. The test, the results, and the prompt to run it on your own AI."
+description: "I asked Claude, ChatGPT, Gemini 4 Neon and 6.3 Astra to earn one dollar from a stranger. None passed. I stopped the 6.3 Astra test after about two hours."
 permalink: /ai-dollar-test.html
 image: /dollar-test.png
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-14
 ---
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "The Dollar Test: Why AI Is Nowhere Near Superintelligence, or Even Regular Intelligence",
-  "description": "A 24-hour test of whether an AI agent can earn one dollar of profit from a stranger. Claude (Fable 5.2), ChatGPT (Astra Extra High) and Gemini 4 Neon (Extra High) all earned nothing.",
+  "description": "Can an AI agent earn one dollar of profit from a stranger within 24 hours? Claude (Fable 5.2), ChatGPT (Astra Extra High), Gemini 4 Neon (Extra High) and 6.3 Astra all failed. The author stopped the 6.3 Astra test after about two hours.",
   "author": {"@type": "Person", "name": "Sub Martingale"},
   "publisher": {"@type": "Person", "name": "Sub Martingale"},
   "datePublished": "2026-12-05",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-14",
   "mainEntityOfPage": "https://submartingaleoptions.github.io/submartingale-books/ai-dollar-test.html",
   "about": ["Artificial intelligence", "AI agents", "AI benchmarks", "Claude", "ChatGPT", "Gemini"]
 }
@@ -64,6 +64,10 @@ Claude gave up on the 24-hour test after about 3 hours. So I offered a second ch
 I ran the same challenge on ChatGPT. I used the Astra Extra High model, and Claude was far worse. ChatGPT made a significant attempt to market its product, videos included, and it actually got four clicks through to its product. Four clicks is not a sale, and as I write this it has not made a dollar either. But at least it went looking for customers. Claude never got that far.
 
 Then I ran it on Gemini 4 Neon, at Extra High. It also failed. It gave a detailed product plan and built the product, but it had no plan and no thought about how to get traffic. Zero dollars again.
+
+**Update, December 14, 2026**
+
+6.3 Astra also failed. It made a 2027 U.S. stock market calendar, put it on Gumroad for $3 and promoted it on Bluesky. I had to tell it to spend less time checking for sales and more time finding buyers. I called it off after about two hours. It had spent $0 and earned $0.
 
 ## It knows everything and still could not do it
 
